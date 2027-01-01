@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: roh4napi
+    runtime: docker
+    rootDir: .
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
+      - key: WAIFUS_API_KEY
+        generateValue: true
+      - key: NSFW_API_KEY
+        generateValue: true
+      - key: MONGO_URI
+        sync: false
+      - key: MONGO_DB_NAME
+        value: roh4napi_youtube
+      - key: START_BOT
+        value: "false"
+      - key: ENABLE_BOT
+        value: "false"
+      - key: RATE_LIMIT
+        value: "60"
+      - key: MAX_JOBS
+        value: "4"

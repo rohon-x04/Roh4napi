@@ -1,0 +1,27 @@
+-r music-api/requirements.txt
+
+httpx[socks]>=0.26
+
+# YouTube plugin dependencies
+aiohttp==3.13.3
+beautifulsoup4==4.14.3
+orjson==3.11.7
+fastapi==0.129.2
+uvicorn[standard]==0.41.0
+kurigram==2.2.25
+tgcrypto==1.2.5
+motor==3.6.0
+pymongo==4.9.2
+yt-dlp[default]
+
+# Upstream YTAPI search integrations (required for full Telegram/YouTube search features)
+https://github.com/IamDvis/pyrogram/archive/dvis.zip
+git+https://github.com/IamDvis/DVIS-SEARCH
+
+# roh4napi integration
+aiofiles>=23.0.0
+
+# roh4n NSFW image moderation integration
+nudenet
+pillow
+python-multipart
